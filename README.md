@@ -1,4 +1,4 @@
-# Hi there, I'm Nazar Yavorskyi 👋
+# Hi there, I'm Nazariy Yavorskyi 👋
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/toyer_8)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/toyer_8/)
